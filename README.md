@@ -1,5 +1,5 @@
 # MindEase
-🧠 MindEase - Student Wellbeing App
+MindEase - Student Wellbeing App
 
 MindEase is an AI powered desktop app built for students who are quietly struggling. It combines mood tracking, stress surveys, academic assessment, breathing exercises, and a personal AI chat helper. Just you and a tool that actually listens.
 
